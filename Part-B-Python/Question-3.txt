@@ -1,0 +1,3 @@
+Q3: In 3 to 5 lines, say which of these issues you would fix first and why, if this were production data feeding a business dashboard
+
+Ans:If this were production data, I would fix duplicate payment IDs first because they could lead to the same payment being counted more than once, resulting in incorrect revenue figures on the dashboard. Next, I would fix payments linked to non-existent rental IDs, as these payments cannot be properly associated with a rental. Finally, I would investigate amount mismatches, since some differences could be due to valid reasons such as discounts, partial payments, or prorated rent.
