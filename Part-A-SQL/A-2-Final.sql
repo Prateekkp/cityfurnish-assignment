@@ -1,6 +1,6 @@
 -- ===== Part A	— SQL =====
 
--- ===== Quesiton: 1 =====
+-- ===== Quesiton: 2 =====
 
 -- For customers who signed up in each calendar month (cohorts), what percentage had 
 -- closed all their rentals within 3 months of signup? Show cohort month and the percentage.

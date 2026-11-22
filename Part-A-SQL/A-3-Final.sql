@@ -19,7 +19,7 @@ join rentals r
 join payments p
 	on p.rental_id = r.rental_id
 group by c.channel
-limit 1;
+order by success_rate desc;
 
 -- b) Which channel brings customers with the longest average rental duration?
 select 
